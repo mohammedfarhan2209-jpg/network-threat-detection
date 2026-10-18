@@ -1,0 +1,49 @@
+# =============================================================================
+# Network Traffic Monitoring and Threat Identification — Requirements
+# =============================================================================
+# Install with:
+#   pip install -r requirements.txt
+#
+# For a clean, isolated setup:
+#   python -m venv venv
+#   source venv/bin/activate        # Windows: venv\Scripts\activate
+#   pip install -r requirements.txt
+# =============================================================================
+
+# --- Core data science stack -------------------------------------------------
+numpy>=1.26,<3.0
+pandas>=2.1,<3.0
+scipy>=1.11,<2.0
+
+# --- Machine learning ---------------------------------------------------------
+scikit-learn>=1.3,<2.0
+xgboost>=2.0,<3.0
+imbalanced-learn>=0.12,<1.0
+
+# --- Explainable AI ------------------------------------------------------------
+shap>=0.44,<1.0
+
+# --- Model persistence ----------------------------------------------------------
+joblib>=1.3,<2.0
+
+# --- Visualization ---------------------------------------------------------------
+matplotlib>=3.8,<4.0
+seaborn>=0.13,<1.0
+plotly>=5.18,<6.0
+
+# --- Dashboard ---------------------------------------------------------------------
+# >=1.37 required for the Live Attack Demo tab's auto-refreshing st.fragment(run_every=...)
+streamlit>=1.37,<2.0
+
+# --- Live traffic demo (real local sockets/HTTP for the live classification demo) ---
+flask>=3.0,<4.0
+requests>=2.31,<3.0
+
+# --- Testing -------------------------------------------------------------------------
+pytest>=8.0,<9.0
+pytest-cov>=4.1,<5.0
+
+# --- Code quality (optional, dev-time) ------------------------------------------------
+black>=24.0,<25.0
+isort>=5.13,<6.0
+flake8>=7.0,<8.0

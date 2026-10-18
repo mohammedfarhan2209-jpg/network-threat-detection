@@ -1,0 +1,72 @@
+/* ThreatScope AI — Dashboard Styling
+   Modern, professional dark-accented theme layered on top of Streamlit's
+   base styles. Kept intentionally lightweight (no external fonts/assets)
+   so the dashboard renders identically offline and in restricted networks. */
+
+.hero {
+    background: linear-gradient(135deg, #0F172A 0%, #1E293B 60%, #164E63 100%);
+    padding: 2rem 2.25rem;
+    border-radius: 14px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 24px rgba(15, 23, 42, 0.25);
+}
+
+.hero h1 {
+    color: #F8FAFC;
+    font-size: 1.85rem;
+    font-weight: 800;
+    margin-bottom: 0.4rem;
+    letter-spacing: -0.02em;
+}
+
+.hero p {
+    color: #94A3B8;
+    font-size: 0.98rem;
+    max-width: 780px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 0.9rem 1rem 0.6rem 1rem;
+}
+
+div[data-testid="stMetricLabel"] {
+    font-weight: 600;
+    color: #475569;
+}
+
+/* Tabs */
+button[data-baseweb="tab"] {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+/* Dataframes */
+div[data-testid="stDataFrame"] {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: #0F172A;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #E2E8F0;
+}
+
+section[data-testid="stSidebar"] hr {
+    border-color: #334155;
+}
+
+/* Buttons */
+.stButton > button, .stDownloadButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+}

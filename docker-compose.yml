@@ -1,0 +1,42 @@
+# =============================================================================
+# docker-compose.yml
+# =============================================================================
+# Two services:
+#   1. `train`     — runs the training pipeline once against synthetic data
+#                    (swap the command to point at real data/raw/*.csv), then
+#                    exits. Writes artifacts to the shared `models`/`reports`
+#                    volumes.
+#   2. `dashboard` — serves the Streamlit app on http://localhost:8501,
+#                    reading whatever artifacts exist in the shared volumes.
+#
+# Usage:
+#   docker compose run --rm train      # train once
+#   docker compose up dashboard        # then launch the dashboard
+#   docker compose up                  # or run both (dashboard waits on train)
+# =============================================================================
+
+services:
+  train:
+    build: .
+    container_name: threat-detection-train
+    command: ["python", "-m", "src.pipeline", "--use-synthetic", "--n-rows", "60000"]
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./reports:/app/reports
+      - ./logs:/app/logs
+
+  dashboard:
+    build: .
+    container_name: threat-detection-dashboard
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./reports:/app/reports
+      - ./logs:/app/logs
+    depends_on:
+      train:
+        condition: service_completed_successfully
+    restart: unless-stopped
