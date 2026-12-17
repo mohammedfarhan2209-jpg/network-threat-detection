@@ -1,5 +1,6 @@
 # 🛡️ Network Traffic Monitoring and Threat Identification Using Analytical Techniques
-
+WORKING DEMO-
+LIVE:https://network-threat-detection-intrusion-detection.streamlit.app/
 A production-quality, end-to-end machine learning system for real-time network
 traffic analysis, anomaly detection, and cyber-threat classification — built
 on the **CICIDS-2017** dataset with a **Random Forest + XGBoost Voting
@@ -509,6 +510,8 @@ Engineering.
 ## License
 
 Released under the [MIT License](LICENSE).
-#   n e t w o r k - t h r e a t - d e t e c t i o n  
- #   n e t w o r k - t h r e a t - d e t e c t i o n  
+#   n e t w o r k - t h r e a t - d e t e c t i o n 
+ 
+ #   n e t w o r k - t h r e a t - d e t e c t i o n 
+ 
  
